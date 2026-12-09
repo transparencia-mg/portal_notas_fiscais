@@ -5359,8 +5359,7 @@ resources:
         - name: valor_total_r
           type: string
     scheme: file
-    title: Itens Notas Dezembro 2025
-    description: ''
+    title: Itens Notas Dezembro 2026
   - dialect:
       delimiter: ;
     encoding: utf-8-sig
@@ -5402,6 +5401,5 @@ resources:
         - name: nota_fiscal_para_aglutinacao
           type: string
     scheme: file
-    title: Notas Fiscais Dezembro 2025
-    description: ''
+    title: Notas Fiscais Dezembro 2026
 title: Notas Fiscais
